@@ -1,0 +1,141 @@
+/**
+ * @file: profile.config.ts
+ * @author: Husain Shaikh
+ * @summary: Full-Stack Engineer with 7+ years of experience in modern web
+ *           applications and WordPress-based platforms.
+ */
+
+// --------------------------------------------------
+// 1. CORE STACK
+// --------------------------------------------------
+const TECH_STACK = {
+  frontend: [
+    "HTML5",          // 100%
+    "CSS3",           // 95%
+    "JavaScript",     // 95%
+    "React.js",       // 90%
+    "Next.js",        // 50%
+    "GSAP"            // 50%
+  ],
+  backend: [
+    "PHP",            // 95%
+    "WordPress Core", // 95%
+    "WooCommerce",    // 90%
+    "Node.js",        // 80%
+    "REST API",       // 90%
+    "MySQL"           // 85%
+    "MongoDb"         // 65%
+  ],
+  tooling: [
+    "Git",
+    "Docker",
+    "Linux",
+    "ACF",
+    "Elementor",
+    "WPForms"
+  ]
+};
+
+// --------------------------------------------------
+// 2. PROFESSIONAL EXPERIENCE
+// --------------------------------------------------
+class ProfessionalHistory {
+
+  /**
+   * SENIOR ENGINEERING ROLE
+   * @period 2021 - Present
+   */
+  public async Senior_FullStack_WordPress(): Promise<object> {
+    const role = "Senior Full-Stack & WordPress Engineer";
+
+    const impact = [
+      "Architected scalable WordPress and React-based applications",
+      "Built custom plugins and backend services for business logic",
+      "Designed REST APIs consumed by React frontends",
+      "Implemented complex WooCommerce checkout and referral systems",
+      "Improved performance, security, and maintainability across projects"
+    ];
+
+    const ownership = {
+      frontend: "Component-driven UI, state management, animations",
+      backend: "Custom PHP logic, API design, database optimization",
+      platform: "End-to-end ownership from architecture to deployment"
+    };
+
+    return { role, impact, ownership };
+  }
+
+  /**
+   * MID-LEVEL EXPERIENCE
+   * @period 2018 - 2021
+   */
+  public FullStack_Web_Engineer(): void {
+    this.role = "Full-Stack Web Developer";
+    this.focus = "Frontend-heavy applications with backend integrations";
+
+    // Delivered production apps using React & WordPress
+    // Worked on performance optimization & SEO
+    // Collaborated with designers, PMs, and QA
+  }
+
+  /**
+   * EARLY CAREER
+   * @period 2016 - 2018
+   */
+  public Web_Developer(): void {
+    this.role = "Web Developer";
+    this.foundation = "HTML, CSS, JavaScript, PHP";
+
+    // Built CMS-driven websites
+    // Learned clean coding practices and debugging
+  }
+}
+
+// --------------------------------------------------
+// 3. SELECTED PROJECTS
+// --------------------------------------------------
+interface Project {
+  name: string;
+  description: string;
+  stack: string[];
+}
+
+const PROJECTS: Project[] = [
+  {
+    name: "Enterprise WooCommerce Affiliate System",
+    description: "Referral-code-based commission engine with admin dashboards and order attribution.",
+    stack: ["WordPress", "WooCommerce", "PHP", "MySQL", "REST API"]
+  },
+  {
+    name: "Headless WordPress + React Platform",
+    description: "Decoupled frontend with React and REST APIs for performance and flexibility.",
+    stack: ["React.js", "Next.js", "WordPress REST API"]
+  },
+  {
+    name: "OS-style Portfolio Platform",
+    description: "Windows and macOS-inspired UI built in React with window management logic.",
+    stack: ["React.js", "CSS", "Animation"]
+  }
+];
+
+// --------------------------------------------------
+// 4. PROFESSIONAL STATUS
+// --------------------------------------------------
+const STATUS = {
+  experience: "7+ Years",
+  availability: "Open to Opportunities",
+  location: "India / Remote",
+  roles: [
+    "Senior Full-Stack Engineer",
+    "Senior WordPress Engineer",
+    "React Developer"
+  ]
+};
+
+export {
+  TECH_STACK,
+  PROJECTS,
+  STATUS
+};
+
+export default new ProfessionalHistory();

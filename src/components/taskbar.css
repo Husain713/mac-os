@@ -1,0 +1,63 @@
+.taskbar {
+    display: flex;
+    gap:10px;
+    align-items: center;
+    background-color: rgba(63, 63, 63, 0.395);
+
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.taskbar .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    padding: 5px;
+    aspect-ratio: 1/1;
+    border-radius: 5px;
+    background: #f0f0f030;
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+}
+
+.taskbar .github,
+.taskbar .cli {
+        background-color: black;
+    }
+
+.taskbar .note {
+        background: linear-gradient(to bottom, rgb(255, 179, 87), rgb(255, 153, 28))
+    }
+
+.taskbar .pdf {
+        background: linear-gradient(to bottom, rgb(255, 65, 78), rgb(255, 25, 40));
+    }
+
+.taskbar .calender,
+.taskbar .mail {
+        background: linear-gradient(to bottom, rgb(105, 94, 255), rgb(66, 52, 255));
+    }
+
+.taskbar .spotify {
+        background: linear-gradient(to bottom, rgb(78, 176, 33), rgb(53, 142, 12));
+    }
+
+.taskbar .link {
+        background: linear-gradient(to bottom, rgb(163, 97, 170), rgb(142, 33, 154));
+    }
+
+
+.taskbar .icon:hover {
+    transform: scale(1.25) translateY(-15px);
+}
+
+.taskbar .icon:hover+.icon,
+.taskbar .icon:has(+.icon:hover)  {
+    transform: scale(1.1) translateY(-10px);
+}
